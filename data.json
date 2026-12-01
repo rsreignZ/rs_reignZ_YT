@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-01T15:29:16.475Z",
+ "updatedAt": "2026-12-01T15:39:37.343Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -724,9 +724,9 @@
    {
     "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
     "name": "@Madhav_Khanna",
-    "points": 21,
+    "points": 26,
     "streams": 1,
-    "messages": 13
+    "messages": 18
    },
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
@@ -736,11 +736,11 @@
     "messages": 18
    },
    {
-    "channelId": "UC6-HLKrBOInqejkaLZ-CUoA",
-    "name": "@SACHIN-gd6zy",
-    "points": 11,
+    "channelId": "UCQVhaxslBUcWslyHgkzolCA",
+    "name": "@burhan493",
+    "points": 15,
     "streams": 1,
-    "messages": 1
+    "messages": 6
    }
   ]
  },
@@ -788,9 +788,9 @@
    "winner": {
     "name": "@Madhav_Khanna",
     "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
-    "total": 321,
+    "total": 326,
     "clipPoints": 300,
-    "activityPoints": 21,
+    "activityPoints": 26,
     "clips": 3
    },
    "runnersUp": [
@@ -800,9 +800,9 @@
      "total": 17
     },
     {
-     "name": "@SACHIN-gd6zy",
-     "channelId": "UC6-HLKrBOInqejkaLZ-CUoA",
-     "total": 11
+     "name": "@burhan493",
+     "channelId": "UCQVhaxslBUcWslyHgkzolCA",
+     "total": 15
     }
    ]
   },
