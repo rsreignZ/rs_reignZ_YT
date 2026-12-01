@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-01T17:20:20.636Z",
+ "updatedAt": "2026-12-01T17:26:26.822Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -724,16 +724,16 @@
    {
     "channelId": "UCQVhaxslBUcWslyHgkzolCA",
     "name": "@burhan493",
-    "points": 72,
+    "points": 76,
     "streams": 1,
-    "messages": 90
+    "messages": 101
    },
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 54,
+    "points": 58,
     "streams": 1,
-    "messages": 78
+    "messages": 87
    },
    {
     "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
@@ -797,12 +797,12 @@
     {
      "name": "@burhan493",
      "channelId": "UCQVhaxslBUcWslyHgkzolCA",
-     "total": 72
+     "total": 76
     },
     {
      "name": "@cractooth",
      "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 54
+     "total": 58
     }
    ]
   },
