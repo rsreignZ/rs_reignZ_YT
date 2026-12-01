@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-01T15:08:03.168Z",
+ "updatedAt": "2026-12-01T15:23:40.096Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -261,9 +261,9 @@
   }
  ],
  "stats": {
-  "clips": 37,
+  "clips": 38,
   "topClipper": "@Madhav_Khanna",
-  "mostActive": null
+  "mostActive": "@Madhav_Khanna"
  },
  "clips": [
   {
@@ -701,15 +701,37 @@
  ],
  "active": {
   "weekStart": "2026-11-30",
-  "top": []
+  "top": [
+   {
+    "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
+    "name": "@Madhav_Khanna",
+    "points": 18,
+    "streams": 1,
+    "messages": 9
+   },
+   {
+    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+    "name": "@cractooth",
+    "points": 15,
+    "streams": 1,
+    "messages": 15
+   },
+   {
+    "channelId": "UC6-HLKrBOInqejkaLZ-CUoA",
+    "name": "@SACHIN-gd6zy",
+    "points": 11,
+    "streams": 1,
+    "messages": 1
+   }
+  ]
  },
  "leaderboard": [
   {
    "rank": 1,
    "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "name": "@Madhav_Khanna",
-   "clips": 22,
-   "score": 2200
+   "clips": 23,
+   "score": 2300
   },
   {
    "rank": 2,
@@ -748,6 +770,30 @@
   }
  ],
  "months": [
+  {
+   "month": "2026-12",
+   "inProgress": true,
+   "winner": {
+    "name": "@Madhav_Khanna",
+    "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
+    "total": 118,
+    "clipPoints": 100,
+    "activityPoints": 18,
+    "clips": 1
+   },
+   "runnersUp": [
+    {
+     "name": "@cractooth",
+     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+     "total": 15
+    },
+    {
+     "name": "@SACHIN-gd6zy",
+     "channelId": "UC6-HLKrBOInqejkaLZ-CUoA",
+     "total": 11
+    }
+   ]
+  },
   {
    "month": "2026-11",
    "inProgress": false,
