@@ -1,11 +1,8 @@
 {
  "version": 2,
- "title": "rs_reignZ",
- "channel": {
-  "name": "rs_reignZ",
-  "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
- },
- "updatedAt": "2026-11-27T19:56:02.059Z",
+ "title": "Stream clips",
+ "channel": null,
+ "updatedAt": "2026-12-01T15:08:03.168Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -19,10 +16,6 @@
  "profile": {
   "description": "Gamer / Game Dev !",
   "socials": [
-   {
-    "platform": "youtube",
-    "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
-   },
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/rs_reignz/"
@@ -270,7 +263,7 @@
  "stats": {
   "clips": 37,
   "topClipper": "@Madhav_Khanna",
-  "mostActive": "@cractooth"
+  "mostActive": null
  },
  "clips": [
   {
@@ -649,8 +642,8 @@
    "id": "16C3B0TJSm3y",
    "title": "Ball Nikaal Raha Tha",
    "seconds": 141,
-   "by": "rs_reignZ",
-   "byChannelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
+   "by": "Streamer",
+   "byChannelId": null,
    "createdAt": "2026-10-04T11:06:40.852Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/16C3B0TJSm3ycb7SRAF5laDLMxtHrrC3L/preview",
@@ -661,8 +654,8 @@
    "id": "1gxLWPrm9aoQ",
    "title": "Tel Khatam Hogya",
    "seconds": 60,
-   "by": "rs_reignZ",
-   "byChannelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
+   "by": "Streamer",
+   "byChannelId": null,
    "createdAt": "2026-10-04T11:06:21.663Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1gxLWPrm9aoQONdpAnuLy0tG5DTZMYrAf/preview",
@@ -673,8 +666,8 @@
    "id": "1oF9zi_lSkc3",
    "title": "This Scene Broke Me",
    "seconds": 143,
-   "by": "rs_reignZ",
-   "byChannelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
+   "by": "Streamer",
+   "byChannelId": null,
    "createdAt": "2026-10-04T11:06:12.209Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1oF9zi_lSkc3P_swNUPfN0a1gleuUKz9u/preview",
@@ -685,8 +678,8 @@
    "id": "1Sh7RbKmkBYa",
    "title": "Laude Wali Behen",
    "seconds": 69,
-   "by": "rs_reignZ",
-   "byChannelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
+   "by": "Streamer",
+   "byChannelId": null,
    "createdAt": "2026-10-04T11:05:46.431Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1Sh7RbKmkBYaft7E1hCIyOXpBwapUVg-x/preview",
@@ -697,8 +690,8 @@
    "id": "1gdzKjVPomx1",
    "title": "Lights On Or Off",
    "seconds": 26,
-   "by": "rs_reignZ",
-   "byChannelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
+   "by": "Streamer",
+   "byChannelId": null,
    "createdAt": "2026-10-04T11:05:20.101Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1gdzKjVPomx1ymPcFk3_6eTmSbWU_LK7v/preview",
@@ -707,30 +700,8 @@
   }
  ],
  "active": {
-  "weekStart": "2026-11-23",
-  "top": [
-   {
-    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "name": "@cractooth",
-    "points": 276,
-    "streams": 4,
-    "messages": 421
-   },
-   {
-    "channelId": "UCQVhaxslBUcWslyHgkzolCA",
-    "name": "@burhan493",
-    "points": 179,
-    "streams": 7,
-    "messages": 142
-   },
-   {
-    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-    "name": "@Kunal_Luthra",
-    "points": 167,
-    "streams": 5,
-    "messages": 199
-   }
-  ]
+  "weekStart": "2026-11-30",
+  "top": []
  },
  "leaderboard": [
   {
@@ -756,13 +727,20 @@
   },
   {
    "rank": 4,
+   "channelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
+   "name": "@rs_reignZ",
+   "clips": 1,
+   "score": 100
+  },
+  {
+   "rank": 5,
    "channelId": "UColG8TKYu5GvEKqEC4gKzrA",
    "name": "@TestingAccount-g9z",
    "clips": 1,
    "score": 100
   },
   {
-   "rank": 5,
+   "rank": 6,
    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "name": "@Kunal_Luthra",
    "clips": 1,
@@ -772,7 +750,7 @@
  "months": [
   {
    "month": "2026-11",
-   "inProgress": true,
+   "inProgress": false,
    "winner": {
     "name": "@Madhav_Khanna",
     "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
