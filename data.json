@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-02T20:22:20.040Z",
+ "updatedAt": "2026-12-03T13:34:41.103Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -263,6 +263,390 @@
   {
    "cmd": "!wow",
    "example": "!sfx wow",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!abesaale",
+   "example": "!sfx abesaale",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!aeladkibohotbolti",
+   "example": "!sfx aeladkibohotbolti",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!ammabehen",
+   "example": "!sfx ammabehen",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!angryscammer",
+   "example": "!sfx angryscammer",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!arpitbalauthjaa",
+   "example": "!sfx arpitbalauthjaa",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!asambhav",
+   "example": "!sfx asambhav",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!auraphonk",
+   "example": "!sfx auraphonk",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!bengaligali",
+   "example": "!sfx bengaligali",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cameramanfocus",
+   "example": "!sfx cameramanfocus",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!chaltifirticocaine",
+   "example": "!sfx chaltifirticocaine",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid10",
+   "example": "!sfx cid10",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid11",
+   "example": "!sfx cid11",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid12",
+   "example": "!sfx cid12",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid13",
+   "example": "!sfx cid13",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid14",
+   "example": "!sfx cid14",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid15",
+   "example": "!sfx cid15",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid16",
+   "example": "!sfx cid16",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid17",
+   "example": "!sfx cid17",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid18",
+   "example": "!sfx cid18",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid19",
+   "example": "!sfx cid19",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid20",
+   "example": "!sfx cid20",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid3",
+   "example": "!sfx cid3",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid4",
+   "example": "!sfx cid4",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid5",
+   "example": "!sfx cid5",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid6",
+   "example": "!sfx cid6",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid7",
+   "example": "!sfx cid7",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid8",
+   "example": "!sfx cid8",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cid9",
+   "example": "!sfx cid9",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cj",
+   "example": "!sfx cj",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!cryingman",
+   "example": "!sfx cryingman",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!deepakkalal1",
+   "example": "!sfx deepakkalal1",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!deepakkalal2",
+   "example": "!sfx deepakkalal2",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!fart",
+   "example": "!sfx fart",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!fatgyidosto",
+   "example": "!sfx fatgyidosto",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!gay",
+   "example": "!sfx gay",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!gokuteleportsfx",
+   "example": "!sfx gokuteleportsfx",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!heyprabhu",
+   "example": "!sfx heyprabhu",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!husshuss",
+   "example": "!sfx husshuss",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!jogaribehove",
+   "example": "!sfx jogaribehove",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!kanchana",
+   "example": "!sfx kanchana",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!khelegafreefire",
+   "example": "!sfx khelegafreefire",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!kyaladkahai",
+   "example": "!sfx kyaladkahai",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!maikechodo",
+   "example": "!sfx maikechodo",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!mistrimanjao",
+   "example": "!sfx mistrimanjao",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!mkbaag",
+   "example": "!sfx mkbaag",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!moan",
+   "example": "!sfx moan",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!modiji1",
+   "example": "!sfx modiji1",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!modiji2",
+   "example": "!sfx modiji2",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!modiji3",
+   "example": "!sfx modiji3",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!modimodimodi",
+   "example": "!sfx modimodimodi",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!phonk",
+   "example": "!sfx phonk",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!puneet",
+   "example": "!sfx puneet",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!puneet1",
+   "example": "!sfx puneet1",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!puneet2",
+   "example": "!sfx puneet2",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!ravanlaugh",
+   "example": "!sfx ravanlaugh",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!srk",
+   "example": "!sfx srk",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tehelkaomlette",
+   "example": "!sfx tehelkaomlette",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!terigandmari",
+   "example": "!sfx terigandmari",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tmkbfjg",
+   "example": "!sfx tmkbfjg",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!uwu",
+   "example": "!sfx uwu",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!yametekudasai",
+   "example": "!sfx yametekudasai",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!ye-le-laude",
+   "example": "!sfx ye-le-laude",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!yekyahaicarry",
+   "example": "!sfx yekyahaicarry",
+   "text": "Plays a sound on stream. Soundboard cooldown applies.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!yekyahuasong",
+   "example": "!sfx yekyahuasong",
    "text": "Plays a sound on stream. Soundboard cooldown applies.",
    "tag": "Everyone"
   }
