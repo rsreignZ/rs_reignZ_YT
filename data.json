@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-03T13:34:41.103Z",
+ "updatedAt": "2026-12-03T22:45:36.141Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -107,31 +107,43 @@
   {
    "cmd": "!tts0",
    "example": "!tts0 gg chat",
-   "text": "C · bright Hinglish. Falls back through lower entries if unavailable.",
+   "text": "3.8 Flash TTS. Falls back through lower entries if unavailable.",
    "tag": "Everyone"
   },
   {
    "cmd": "!tts1",
    "example": "!tts1 gg chat",
-   "text": "3.8 Flash TTS. Falls back through lower entries if unavailable.",
+   "text": "3.8 Flash-Lite TTS. Falls back through lower entries if unavailable.",
    "tag": "Everyone"
   },
   {
    "cmd": "!tts2",
    "example": "!tts2 gg chat",
-   "text": "3.8 Flash-Lite TTS. Falls back through lower entries if unavailable.",
+   "text": "3.1 Flash TTS (preview). Falls back through lower entries if unavailable.",
    "tag": "Everyone"
   },
   {
    "cmd": "!tts3",
    "example": "!tts3 gg chat",
-   "text": "3.1 Flash TTS (preview). Falls back through lower entries if unavailable.",
+   "text": "2.5 Flash TTS (preview). Falls back through lower entries if unavailable.",
    "tag": "Everyone"
   },
   {
    "cmd": "!tts4",
    "example": "!tts4 gg chat",
-   "text": "2.5 Flash TTS (preview). Falls back through lower entries if unavailable.",
+   "text": "Indus Inaya - CPU Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts5",
+   "example": "!tts5 gg chat",
+   "text": "Jugnu Lite - CPU Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts6",
+   "example": "!tts6 gg chat",
+   "text": "C · bright Hinglish. Falls back through lower entries if unavailable.",
    "tag": "Everyone"
   },
   {
