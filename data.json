@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-03T22:45:36.141Z",
+ "updatedAt": "2026-12-04T16:07:17.421Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -666,7 +666,7 @@
  "stats": {
   "clips": 40,
   "topClipper": "@Madhav_Khanna",
-  "mostActive": "@burhan493"
+  "mostActive": "@cractooth"
  },
  "clips": [
   {
@@ -1118,18 +1118,18 @@
   "weekStart": "2026-11-30",
   "top": [
    {
+    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+    "name": "@cractooth",
+    "points": 127,
+    "streams": 4,
+    "messages": 147
+   },
+   {
     "channelId": "UCQVhaxslBUcWslyHgkzolCA",
     "name": "@burhan493",
     "points": 113,
     "streams": 2,
     "messages": 137
-   },
-   {
-    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "name": "@cractooth",
-    "points": 109,
-    "streams": 3,
-    "messages": 130
    },
    {
     "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
@@ -1191,14 +1191,14 @@
    },
    "runnersUp": [
     {
+     "name": "@cractooth",
+     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+     "total": 127
+    },
+    {
      "name": "@burhan493",
      "channelId": "UCQVhaxslBUcWslyHgkzolCA",
      "total": 113
-    },
-    {
-     "name": "@cractooth",
-     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 109
     }
    ]
   },
