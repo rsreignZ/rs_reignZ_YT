@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-04T19:39:42.361Z",
+ "updatedAt": "2026-12-07T15:44:28.801Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -666,7 +666,7 @@
  "stats": {
   "clips": 40,
   "topClipper": "@Madhav_Khanna",
-  "mostActive": "@cractooth"
+  "mostActive": null
  },
  "clips": [
   {
@@ -1115,30 +1115,8 @@
   }
  ],
  "active": {
-  "weekStart": "2026-11-30",
-  "top": [
-   {
-    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "name": "@cractooth",
-    "points": 221,
-    "streams": 4,
-    "messages": 297
-   },
-   {
-    "channelId": "UCQVhaxslBUcWslyHgkzolCA",
-    "name": "@burhan493",
-    "points": 113,
-    "streams": 2,
-    "messages": 137
-   },
-   {
-    "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
-    "name": "@PREETISHDWIVEDI",
-    "points": 88,
-    "streams": 3,
-    "messages": 96
-   }
-  ]
+  "weekStart": "2026-12-07",
+  "top": []
  },
  "leaderboard": [
   {
