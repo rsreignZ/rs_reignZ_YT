@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-07T18:40:40.416Z",
+ "updatedAt": "2026-12-07T18:50:50.630Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1120,9 +1120,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 78,
+    "points": 87,
     "streams": 1,
-    "messages": 104
+    "messages": 119
    },
    {
     "channelId": "UCApAOGs-bn4rebuZ_NhVGEA",
@@ -1193,7 +1193,7 @@
     {
      "name": "@cractooth",
      "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 299
+     "total": 308
     },
     {
      "name": "@burhan493",
