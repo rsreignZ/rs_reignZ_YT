@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-08T19:26:01.237Z",
+ "updatedAt": "2026-12-08T19:36:13.454Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1120,16 +1120,16 @@
    {
     "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
     "name": "@PREETISHDWIVEDI",
-    "points": 112,
+    "points": 119,
     "streams": 3,
-    "messages": 117
+    "messages": 128
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 88,
+    "points": 90,
     "streams": 2,
-    "messages": 119
+    "messages": 122
    }
   ]
  },
@@ -1198,7 +1198,7 @@
     {
      "name": "@PREETISHDWIVEDI",
      "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
-     "total": 200
+     "total": 207
     }
    ]
   },
