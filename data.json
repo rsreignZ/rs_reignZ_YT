@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-08T18:27:16.102Z",
+ "updatedAt": "2026-12-08T18:42:32.293Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1113,9 +1113,16 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 169,
-    "streams": 2,
-    "messages": 270
+    "points": 180,
+    "streams": 3,
+    "messages": 271
+   },
+   {
+    "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
+    "name": "@PREETISHDWIVEDI",
+    "points": 86,
+    "streams": 3,
+    "messages": 80
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1123,13 +1130,6 @@
     "points": 65,
     "streams": 1,
     "messages": 99
-   },
-   {
-    "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
-    "name": "@PREETISHDWIVEDI",
-    "points": 60,
-    "streams": 1,
-    "messages": 72
    }
   ]
  },
@@ -1184,9 +1184,9 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 390,
+    "total": 401,
     "clipPoints": 0,
-    "activityPoints": 390,
+    "activityPoints": 401,
     "clips": 0
    },
    "runnersUp": [
@@ -1198,7 +1198,7 @@
     {
      "name": "@PREETISHDWIVEDI",
      "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
-     "total": 148
+     "total": 174
     }
    ]
   },
