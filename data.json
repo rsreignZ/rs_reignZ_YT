@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-08T21:24:35.295Z",
+ "updatedAt": "2026-12-08T21:36:09.697Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1120,9 +1120,9 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 133,
+    "points": 140,
     "streams": 2,
-    "messages": 186
+    "messages": 199
    },
    {
     "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
