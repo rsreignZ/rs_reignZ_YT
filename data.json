@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-09T19:44:01.291Z",
+ "updatedAt": "2026-12-09T19:56:48.499Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1120,9 +1120,9 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 211,
+    "points": 216,
     "streams": 3,
-    "messages": 300
+    "messages": 310
    },
    {
     "channelId": "UCWFl1PtfkzUp16Gxx5qULnw",
@@ -1184,9 +1184,9 @@
    "winner": {
     "name": "@Kunal_Luthra",
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-    "total": 556,
+    "total": 561,
     "clipPoints": 300,
-    "activityPoints": 256,
+    "activityPoints": 261,
     "clips": 3
    },
    "runnersUp": [
