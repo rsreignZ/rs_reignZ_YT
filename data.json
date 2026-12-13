@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-13T18:26:29.992Z",
+ "updatedAt": "2026-12-13T18:37:29.198Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -666,7 +666,7 @@
  "stats": {
   "clips": 44,
   "topClipper": "@Madhav_Khanna",
-  "mostActive": "@cractooth"
+  "mostActive": "@Kunal_Luthra"
  },
  "clips": [
   {
@@ -1115,28 +1115,14 @@
   }
  ],
  "active": {
-  "weekStart": "2026-12-07",
+  "weekStart": "2026-12-14",
   "top": [
-   {
-    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "name": "@cractooth",
-    "points": 760,
-    "streams": 15,
-    "messages": 1096
-   },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 466,
-    "streams": 12,
-    "messages": 607
-   },
-   {
-    "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
-    "name": "@palac_vatsa",
-    "points": 183,
-    "streams": 5,
-    "messages": 279
+    "points": 12,
+    "streams": 1,
+    "messages": 4
    }
   ]
  },
@@ -1193,7 +1179,7 @@
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 811
+     "total": 816
     },
     {
      "name": "@Madhav_Khanna",
