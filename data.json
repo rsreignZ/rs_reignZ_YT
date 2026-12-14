@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-14T18:06:51.633Z",
+ "updatedAt": "2026-12-14T18:27:51.939Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1120,9 +1120,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 60,
+    "points": 66,
     "streams": 3,
-    "messages": 48
+    "messages": 56
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1184,9 +1184,9 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1031,
+    "total": 1037,
     "clipPoints": 0,
-    "activityPoints": 1031,
+    "activityPoints": 1037,
     "clips": 0
    },
    "runnersUp": [
