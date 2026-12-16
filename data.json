@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-15T20:45:26.913Z",
+ "updatedAt": "2026-12-16T17:12:38.422Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -60,6 +60,18 @@
    "text": "Bookmarks the moment with a timestamp so it can be found later."
   },
   {
+   "cmd": "!tts",
+   "example": "!tts gg everyone",
+   "text": "Reads your message out loud on stream. No links.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!ping",
+   "example": "!ping",
+   "text": "Gets the streamer's attention: the stream voice says your name.",
+   "tag": "Everyone"
+  },
+  {
    "cmd": "!clips",
    "example": "!clips",
    "text": "Get the link to every saved clip."
@@ -91,6 +103,48 @@
    "example": "yes",
    "text": "Approve or drop a waiting clip. If several are waiting, add the code from the prompt: yes K7QM.",
    "tag": "Nakama only"
+  },
+  {
+   "cmd": "!tts0",
+   "example": "!tts0 gg chat",
+   "text": "3.8 Flash TTS. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts1",
+   "example": "!tts1 gg chat",
+   "text": "3.8 Flash-Lite TTS. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts2",
+   "example": "!tts2 gg chat",
+   "text": "3.1 Flash TTS (preview). Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts3",
+   "example": "!tts3 gg chat",
+   "text": "2.5 Flash TTS (preview). Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts4",
+   "example": "!tts4 gg chat",
+   "text": "Indus Inaya - CPU Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts5",
+   "example": "!tts5 gg chat",
+   "text": "Jugnu Lite - CPU Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts6",
+   "example": "!tts6 gg chat",
+   "text": "C · bright Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
   },
   {
    "cmd": "!aah",
@@ -1066,9 +1120,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 224,
-    "streams": 5,
-    "messages": 264
+    "points": 237,
+    "streams": 6,
+    "messages": 270
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1130,9 +1184,9 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1195,
+    "total": 1208,
     "clipPoints": 0,
-    "activityPoints": 1195,
+    "activityPoints": 1208,
     "clips": 0
    },
    "runnersUp": [
