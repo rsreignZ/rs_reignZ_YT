@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-17T16:15:04.486Z",
+ "updatedAt": "2026-12-17T16:25:32.604Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1277,16 +1277,16 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 298,
+    "points": 303,
     "streams": 7,
-    "messages": 353
+    "messages": 366
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 149,
-    "streams": 6,
-    "messages": 135
+    "points": 164,
+    "streams": 7,
+    "messages": 142
    },
    {
     "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
@@ -1341,16 +1341,16 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1269,
+    "total": 1274,
     "clipPoints": 0,
-    "activityPoints": 1269,
+    "activityPoints": 1274,
     "clips": 0
    },
    "runnersUp": [
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 953
+     "total": 968
     },
     {
      "name": "@Madhav_Khanna",
