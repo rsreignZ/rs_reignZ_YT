@@ -10,7 +10,10 @@
   }
   const ytEmbed = id => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?rel=0&modestbranding=1`;
   const ytWatch = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+  const ytWatchAt = (id, startMs) => `${ytWatch(id)}&t=${Math.max(0, Math.floor(startMs / 1000))}s`;
+  const ytThumb = id => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`;
   const length = s => Number.isFinite(s) && s > 0 ? `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}` : null;
+  const clock = s => { const v = Math.max(0, Number(s) || 0); return `${Math.floor(v / 60)}:${String(Math.floor(v % 60)).padStart(2, '0')}`; };
   const points = n => Number(n || 0).toLocaleString();
   const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
   const rtf = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' });
@@ -80,16 +83,21 @@
     const grid = $('clip-grid');
     if (!d.clips.length) return grid.replaceChildren(empty('No clips yet', 'Type !clip in chat during the next stream and it will show up here.'));
     grid.replaceChildren(...d.clips.map(c => {
-      const card = el('article', 'clip'), len = length(c.seconds);
+      const card = el('article', 'clip');
+      const sec = c.seconds || (Number.isFinite(c.lengthMs) ? Math.round(c.lengthMs / 1000) : null), len = length(sec);
+      const isYoutube = Boolean(c.videoId && Number.isFinite(c.startMs) && c.startMs >= 0 && Number.isFinite(c.lengthMs) && c.lengthMs > 0);
+      const thumbSrc = c.thumb || (isYoutube ? ytThumb(c.videoId) : null);
       const thumb = el('button', 'thumb'); thumb.type = 'button'; thumb.setAttribute('aria-label', `Play “${c.title}”${len ? ', ' + len : ''}`);
-      thumb.append(thumbBox(c.thumb, c.title, c.vertical), el('span', 'play', '▶'));
+      thumb.append(thumbBox(thumbSrc, c.title, c.vertical), el('span', 'play', '▶'));
       if (len) thumb.append(el('span', 'len', len));
-      thumb.onclick = () => play({ title: c.title, src: c.embed, download: c.download, vertical: c.vertical, meta: ['Clipped by ', el('b', null, c.by), `${len ? ' · ' + len : ''} · ${new Date(c.createdAt).toLocaleDateString()}`] });
+      const meta = ['Clipped by ', el('b', null, c.by), `${len ? ' · ' + len : ''} · ${new Date(c.createdAt).toLocaleDateString()}`];
+      thumb.onclick = () => isYoutube
+        ? play({ title: c.title, youtube: { videoId: c.videoId, startMs: c.startMs, lengthMs: c.lengthMs, checked: !!c.checked }, open: ytWatchAt(c.videoId, c.startMs), openLabel: 'Watch on YouTube ↗', vertical: c.vertical, meta })
+        : play({ title: c.title, src: c.embed, vertical: c.vertical, meta });
       const body = el('div', 'clip-body'), by = el('p', 'by');
       by.append('✂ clipped by ', el('b', null, c.by));
       body.append(el('h3', null, c.title), by, el('p', 'when', ago(c.createdAt)));
-      const dl = el('a', 'dl', '↓'); dl.href = c.download; dl.rel = 'noopener'; dl.setAttribute('aria-label', `Download “${c.title}”`); dl.title = 'Download';
-      card.append(thumb, body, dl); return card;
+      card.append(thumb, body); return card;
     }));
   }
 
@@ -172,17 +180,139 @@
     }));
   }
 
-  // Clips play in Google Drive's player (the only way Drive lets another website play a video);
-  // tournament videos in YouTube's. Drive's phone player puts its controls above the video, so
-  // its box is taller than the video (see .frame.drive in site.css).
+  // Clips with a YouTube VOD mapping play via the official YouTube IFrame API (start + length,
+  // stop at the end, replay). Unmapped clips and owner uploads fall back to Google Drive's embed
+  // (play only, no downloads); tournament videos play via YouTube embed.
   const dialog = $('player'), frame = $('player-frame'), box = $('player-box');
-  function play({ title, src, open, openLabel, download, vertical, meta }) {
+  const ytHost = $('player-yt'), ytControls = $('player-yt-controls'), ytSeek = $('player-seek');
+  const ytClock = $('player-clock'), ytPlayBtn = $('player-play'), ytReplayBtn = $('player-replay'), ytStatus = $('player-status');
+
+  let ytApiPromise = null, ytPlayer = null, ytTimer = null, ytGen = 0, ytStart = 0, ytLen = 0, ytEnded = false;
+  function loadYouTubeApi() {
+    if (window.YT?.Player) return Promise.resolve();
+    if (ytApiPromise) return ytApiPromise;
+    ytApiPromise = new Promise((resolve, reject) => {
+      const old = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = () => { old?.(); resolve(); };
+      if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+        const script = document.createElement('script');
+        script.src = 'https://www.youtube.com/iframe_api';
+        script.onerror = () => reject(new Error('YouTube player could not load.'));
+        document.head.append(script);
+      }
+      setTimeout(() => { if (!window.YT?.Player) reject(new Error('YouTube player timed out. Check your connection.')); }, 15000);
+    }).catch(e => { ytApiPromise = null; throw e; });
+    return ytApiPromise;
+  }
+  function setYtStatus(text) { ytStatus.textContent = text || ''; ytStatus.hidden = !text; }
+  function stopYouTubeClip() {
+    ytGen++;
+    if (ytTimer) { clearInterval(ytTimer); ytTimer = null; }
+    try { ytPlayer?.destroy?.(); } catch {}
+    ytPlayer = null; ytEnded = false;
+    ytHost.replaceChildren(); ytHost.hidden = true;
+    ytControls.hidden = true; setYtStatus('');
+  }
+  async function startYouTubeClip({ videoId, startMs, lengthMs }) {
+    stopYouTubeClip();
+    const current = ++ytGen;
+    ytStart = Math.max(0, startMs / 1000);
+    ytLen = Math.max(1, lengthMs / 1000);
+    ytEnded = false;
+    frame.hidden = true; frame.src = 'about:blank';
+    ytHost.hidden = false;
+    ytControls.hidden = false;
+    ytSeek.max = ytLen; ytSeek.value = 0;
+    ytClock.textContent = `${clock(0)} / ${clock(ytLen)}`;
+    ytPlayBtn.textContent = 'Play';
+    setYtStatus('Loading YouTube player…');
+    try {
+      await loadYouTubeApi();
+      if (current !== ytGen) return;
+      const mount = el('div'); mount.id = 'player-yt-mount';
+      ytHost.replaceChildren(mount);
+      ytPlayer = new window.YT.Player(mount, {
+        width: '100%', height: '100%', host: 'https://www.youtube.com', videoId,
+        playerVars: { playsinline: 1, controls: 1, rel: 0, modestbranding: 1, origin: location.origin },
+        events: {
+          onReady: () => {
+            if (current !== ytGen) return;
+            ytPlayer.loadVideoById({ videoId, startSeconds: ytStart, endSeconds: ytStart + ytLen });
+            setYtStatus('');
+          },
+          onStateChange: e => {
+            if (current !== ytGen) return;
+            if (e.data === 0) ytEnded = true;
+            ytPlayBtn.textContent = e.data === 1 ? 'Pause' : 'Play';
+            const duration = ytPlayer.getDuration?.() || 0;
+            if (duration > 0 && duration <= ytStart) {
+              ytPlayer.pauseVideo?.();
+              setYtStatus('This clip timestamp is past the end of the YouTube video.');
+            } else if (duration > 0 && ytStart + ytLen > duration) {
+              ytLen = Math.max(1, duration - ytStart);
+              ytSeek.max = ytLen;
+            }
+          },
+          onError: e => {
+            if (current !== ytGen) return;
+            setYtStatus(`YouTube could not play this clip (code ${e.data}).`);
+          }
+        }
+      });
+      ytTimer = setInterval(() => {
+        if (current !== ytGen || !ytPlayer?.getCurrentTime) return;
+        const t = ytPlayer.getCurrentTime();
+        if (t >= ytStart + ytLen) {
+          ytPlayer.pauseVideo?.();
+          ytEnded = true;
+          ytPlayBtn.textContent = 'Play';
+        } else if (ytPlayer.getPlayerState?.() === 1 && t < ytStart - 0.5) {
+          ytPlayer.seekTo?.(ytStart, true);
+        }
+        const rel = Math.max(0, Math.min(ytLen, t - ytStart));
+        if (document.activeElement !== ytSeek) ytSeek.value = rel;
+        ytClock.textContent = `${clock(rel)} / ${clock(ytLen)}`;
+      }, 200);
+    } catch (error) {
+      if (current === ytGen) setYtStatus(error.message || 'YouTube player could not load.');
+    }
+  }
+  ytSeek.oninput = () => {
+    if (!ytPlayer?.seekTo) return;
+    ytEnded = false;
+    const rel = Math.max(0, Math.min(ytLen, Number(ytSeek.value)));
+    ytPlayer.seekTo(ytStart + rel, true);
+    ytClock.textContent = `${clock(rel)} / ${clock(ytLen)}`;
+  };
+  ytPlayBtn.onclick = () => {
+    if (!ytPlayer?.getPlayerState) return;
+    if (ytPlayer.getPlayerState() === 1) ytPlayer.pauseVideo();
+    else {
+      const t = ytPlayer.getCurrentTime?.() || 0;
+      if (ytEnded || t < ytStart || t >= ytStart + ytLen) { ytPlayer.seekTo(ytStart, true); ytEnded = false; }
+      ytPlayer.playVideo();
+    }
+  };
+  ytReplayBtn.onclick = () => {
+    if (!ytPlayer?.seekTo) return;
+    ytEnded = false;
+    ytPlayer.seekTo(ytStart, true);
+    ytPlayer.playVideo();
+  };
+
+  function play({ title, src, youtube, open, openLabel, vertical, meta }) {
     $('player-title').textContent = title; $('player-meta').replaceChildren(...meta);
-    box.classList.toggle('vertical', !!vertical); box.classList.toggle('drive', /^https:\/\/drive\.google\.com\//.test(src));
-    frame.src = src;
+    box.classList.toggle('vertical', !!vertical);
+    box.classList.toggle('drive', !youtube && /^https:\/\/drive\.google\.com\//.test(src || ''));
     $('player-open').hidden = !open; if (open) { $('player-open').href = open; $('player-open').textContent = openLabel; }
-    $('player-dl').hidden = !download; if (download) $('player-dl').href = download;
     $('player-full').hidden = !(box.requestFullscreen || box.webkitRequestFullscreen);
+    if (youtube) {
+      startYouTubeClip(youtube);
+    } else {
+      stopYouTubeClip();
+      frame.hidden = false;
+      frame.src = src;
+    }
     dialog.showModal();
   }
   // Full screen for the whole player; on phones, sideways clips turn the screen sideways too.
@@ -192,7 +322,7 @@
       if (!box.classList.contains('vertical')) await screen.orientation?.lock?.('landscape').catch(() => {});
     } catch {}
   };
-  dialog.addEventListener('close', () => { frame.src = 'about:blank'; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); });
+  dialog.addEventListener('close', () => { stopYouTubeClip(); frame.src = 'about:blank'; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); });
   dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
   $('player-close').onclick = () => dialog.close();
 

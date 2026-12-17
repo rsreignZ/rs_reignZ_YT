@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-16T19:21:28.339Z",
+ "updatedAt": "2026-12-17T07:28:24.739Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -670,6 +670,62 @@
  },
  "clips": [
   {
+   "id": "31d25aed-56a",
+   "title": "majehimaje",
+   "seconds": 67,
+   "by": "@Madhav_Khanna",
+   "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
+   "createdAt": "2026-12-12T17:30:43.924Z",
+   "vertical": false,
+   "thumb": "thumbs/31d25aed-56a.jpg",
+   "videoId": "fQOkqlAf7O8",
+   "startMs": 3486888,
+   "lengthMs": 67200,
+   "checked": true
+  },
+  {
+   "id": "5d457605-b11",
+   "title": "woah",
+   "seconds": 120,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-08T22:06:39.732Z",
+   "vertical": false,
+   "thumb": "thumbs/5d457605-b11.jpg",
+   "videoId": "GilpYlnuqkQ",
+   "startMs": 22557384,
+   "lengthMs": 121003,
+   "checked": true
+  },
+  {
+   "id": "e4e836f3-b34",
+   "title": "seconds",
+   "seconds": 60,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-08T22:05:41.943Z",
+   "vertical": false,
+   "thumb": "thumbs/e4e836f3-b34.jpg",
+   "videoId": "GilpYlnuqkQ",
+   "startMs": 22559368,
+   "lengthMs": 60544,
+   "checked": true
+  },
+  {
+   "id": "2ad7fc94-23e",
+   "title": "Chat highlight",
+   "seconds": 30,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-08T22:05:17.822Z",
+   "vertical": false,
+   "thumb": "thumbs/2ad7fc94-23e.jpg",
+   "videoId": "GilpYlnuqkQ",
+   "startMs": 22564403,
+   "lengthMs": 30870,
+   "checked": true
+  },
+  {
    "id": "e238381c-181",
    "title": "untitled emoji test 🤔",
    "seconds": 67,
@@ -677,9 +733,39 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-12-01T15:27:45.937Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1PZTfZ_XWAMnA02kTvr96VCrySTnB58PL/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1PZTfZ_XWAMnA02kTvr96VCrySTnB58PL&export=download",
-   "thumb": "thumbs/e238381c-181.jpg"
+   "thumb": "thumbs/e238381c-181.jpg",
+   "videoId": "BTlQctrrrnc",
+   "startMs": 699790,
+   "lengthMs": 67136,
+   "checked": true
+  },
+  {
+   "id": "1f0c0ee8-fba",
+   "title": "untitled clip",
+   "seconds": 67,
+   "by": "@Madhav_Khanna",
+   "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
+   "createdAt": "2026-12-01T15:25:54.256Z",
+   "vertical": false,
+   "thumb": "thumbs/1f0c0ee8-fba.jpg",
+   "videoId": "BTlQctrrrnc",
+   "startMs": 586788,
+   "lengthMs": 67734,
+   "checked": true
+  },
+  {
+   "id": "61eb48c8-6d0",
+   "title": "nice jihadi joke 🤣",
+   "seconds": 67,
+   "by": "@Madhav_Khanna",
+   "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
+   "createdAt": "2026-12-01T15:23:28.757Z",
+   "vertical": false,
+   "thumb": "thumbs/61eb48c8-6d0.jpg",
+   "videoId": "BTlQctrrrnc",
+   "startMs": 444793,
+   "lengthMs": 67499,
+   "checked": true
   },
   {
    "id": "c0e8a684-00b",
@@ -689,9 +775,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-11-26T19:21:23.595Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1eU7Wt8JjBsvRV6HEi_HbJSVZBmi2xA0J/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1eU7Wt8JjBsvRV6HEi_HbJSVZBmi2xA0J&export=download",
-   "thumb": "thumbs/c0e8a684-00b.jpg"
+   "thumb": "thumbs/c0e8a684-00b.jpg",
+   "videoId": "2Jy19GJBbyY",
+   "startMs": 14239698,
+   "lengthMs": 67691,
+   "checked": true
   },
   {
    "id": "c5e0878b-9b4",
@@ -701,9 +789,25 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-11-25T16:55:56.024Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1bTjugjbgxiAYgWFepj3hBf1UgfiUhZz2/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1bTjugjbgxiAYgWFepj3hBf1UgfiUhZz2&export=download",
-   "thumb": "thumbs/c5e0878b-9b4.jpg"
+   "thumb": "thumbs/c5e0878b-9b4.jpg",
+   "videoId": "VSPPgR1-kNI",
+   "startMs": 2548228,
+   "lengthMs": 67542,
+   "checked": true
+  },
+  {
+   "id": "6c20875a-048",
+   "title": "NO TITLE",
+   "seconds": 67,
+   "by": "@Madhav_Khanna",
+   "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
+   "createdAt": "2026-10-28T17:09:19.219Z",
+   "vertical": false,
+   "thumb": "thumbs/6c20875a-048.jpg",
+   "videoId": "ZV7gQmiSWrg",
+   "startMs": 4183148,
+   "lengthMs": 67414,
+   "checked": true
   },
   {
    "id": "2c2e4370-49f",
@@ -713,9 +817,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-23T19:15:29.084Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1EJTJwX8bo1c1sWMJiJ_vp9lWUFBEtn9R/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1EJTJwX8bo1c1sWMJiJ_vp9lWUFBEtn9R&export=download",
-   "thumb": "thumbs/2c2e4370-49f.jpg"
+   "thumb": "thumbs/2c2e4370-49f.jpg",
+   "videoId": "eeMkkFO_LJg",
+   "startMs": 8453570,
+   "lengthMs": 67520,
+   "checked": true
   },
   {
    "id": "2f7754b2-d44",
@@ -725,9 +831,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-23T19:05:09.641Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1AHPISSF2LadE1nMo24IVx-jeXDPZ_tWz/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1AHPISSF2LadE1nMo24IVx-jeXDPZ_tWz&export=download",
-   "thumb": "thumbs/2f7754b2-d44.jpg"
+   "thumb": "thumbs/2f7754b2-d44.jpg",
+   "videoId": "eeMkkFO_LJg",
+   "startMs": 7850584,
+   "lengthMs": 67264,
+   "checked": true
   },
   {
    "id": "b40d4057-7ea",
@@ -737,9 +845,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-22T18:17:12.124Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1Vpjh-aLvgrNxtKv3HEZBe91Wg2IJxT5p/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1Vpjh-aLvgrNxtKv3HEZBe91Wg2IJxT5p&export=download",
-   "thumb": "thumbs/b40d4057-7ea.jpg"
+   "thumb": "thumbs/b40d4057-7ea.jpg",
+   "videoId": "wIaetTahn-I",
+   "startMs": 7396806,
+   "lengthMs": 119787,
+   "checked": true
   },
   {
    "id": "35c311e6-23d",
@@ -749,9 +859,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-22T18:16:23.338Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1xS8LBMfZqBvR0N6u4Q9E9N9iz1EQkpuL/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1xS8LBMfZqBvR0N6u4Q9E9N9iz1EQkpuL&export=download",
-   "thumb": "thumbs/35c311e6-23d.jpg"
+   "thumb": "thumbs/35c311e6-23d.jpg",
+   "videoId": "wIaetTahn-I",
+   "startMs": 7365787,
+   "lengthMs": 100736,
+   "checked": true
   },
   {
    "id": "9ce9d5db-478",
@@ -761,9 +873,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-22T18:05:48.771Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1Xdv5QLgTodBb2EHrBCKmbnkx91vXTbnX/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1Xdv5QLgTodBb2EHrBCKmbnkx91vXTbnX&export=download",
-   "thumb": "thumbs/9ce9d5db-478.jpg"
+   "thumb": "thumbs/9ce9d5db-478.jpg",
+   "videoId": "wIaetTahn-I",
+   "startMs": 6766811,
+   "lengthMs": 67456,
+   "checked": true
   },
   {
    "id": "5738a24b-f17",
@@ -773,9 +887,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-22T17:29:39.274Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1D1LBoJCb9J2B-l-juDuYDZyp-L0bWb3C/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1D1LBoJCb9J2B-l-juDuYDZyp-L0bWb3C&export=download",
-   "thumb": "thumbs/5738a24b-f17.jpg"
+   "thumb": "thumbs/5738a24b-f17.jpg",
+   "videoId": "wIaetTahn-I",
+   "startMs": 4563803,
+   "lengthMs": 100694,
+   "checked": true
   },
   {
    "id": "c8fd62ff-cad",
@@ -785,9 +901,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-22T17:26:45.469Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1gMYSLZ4JbLu4VIJ1zg3mOOdMVakF-Cma/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1gMYSLZ4JbLu4VIJ1zg3mOOdMVakF-Cma&export=download",
-   "thumb": "thumbs/c8fd62ff-cad.jpg"
+   "thumb": "thumbs/c8fd62ff-cad.jpg",
+   "videoId": "wIaetTahn-I",
+   "startMs": 4422811,
+   "lengthMs": 67264,
+   "checked": true
   },
   {
    "id": "16596156-237",
@@ -797,9 +915,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-22T17:15:04.326Z",
    "vertical": true,
-   "embed": "https://drive.google.com/file/d/1LamVied9ZtFPr59a6HecucRqDBZiXC1j/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1LamVied9ZtFPr59a6HecucRqDBZiXC1j&export=download",
-   "thumb": "thumbs/16596156-237.jpg"
+   "thumb": "thumbs/16596156-237.jpg",
+   "videoId": "wIaetTahn-I",
+   "startMs": 3719793,
+   "lengthMs": 67136,
+   "checked": true
   },
   {
    "id": "c42d1900-4ab",
@@ -809,9 +929,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-20T17:58:43.636Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1cl7IS_v7t0YbkdAEUZ1Wl2d8SYNwdaSo/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1cl7IS_v7t0YbkdAEUZ1Wl2d8SYNwdaSo&export=download",
-   "thumb": "thumbs/c42d1900-4ab.jpg"
+   "thumb": "thumbs/c42d1900-4ab.jpg",
+   "videoId": "wzzSWBrQRBA",
+   "startMs": 5836952,
+   "lengthMs": 67435,
+   "checked": true
   },
   {
    "id": "27e5844e-010",
@@ -821,9 +943,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-20T16:38:54.404Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1n-auFWlnzcBnbbFNiL4I9CUo1N7TkQc4/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1n-auFWlnzcBnbbFNiL4I9CUo1N7TkQc4&export=download",
-   "thumb": "thumbs/27e5844e-010.jpg"
+   "thumb": "thumbs/27e5844e-010.jpg",
+   "videoId": "wzzSWBrQRBA",
+   "startMs": 1060760,
+   "lengthMs": 47766,
+   "checked": true
   },
   {
    "id": "503cca3d-d65",
@@ -833,9 +957,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-20T16:27:08.039Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1_XuebyMabxyu5KIGSkqvd-mVUJHKPcA3/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1_XuebyMabxyu5KIGSkqvd-mVUJHKPcA3&export=download",
-   "thumb": "thumbs/503cca3d-d65.jpg"
+   "thumb": "thumbs/503cca3d-d65.jpg",
+   "videoId": "wzzSWBrQRBA",
+   "startMs": 339074,
+   "lengthMs": 67200,
+   "checked": true
   },
   {
    "id": "9dc33647-76a",
@@ -845,9 +971,11 @@
    "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "createdAt": "2026-10-16T18:05:00.140Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1DQVxCsy92k3I7LjVbrXpPRheQXVAzJDL/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1DQVxCsy92k3I7LjVbrXpPRheQXVAzJDL&export=download",
-   "thumb": "thumbs/9dc33647-76a.jpg"
+   "thumb": "thumbs/9dc33647-76a.jpg",
+   "videoId": "WwmyD_dJdCU",
+   "startMs": 2538649,
+   "lengthMs": 121003,
+   "checked": true
   },
   {
    "id": "b0a25f11-4de",
@@ -857,9 +985,11 @@
    "byChannelId": "UCYv0cFxebCgV1iP6RbcN6nQ",
    "createdAt": "2026-10-16T18:02:19.142Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1CN3M_IxDDjeI3I6LDk3v_a7iroomG64V/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1CN3M_IxDDjeI3I6LDk3v_a7iroomG64V&export=download",
-   "thumb": "thumbs/b0a25f11-4de.jpg"
+   "thumb": "thumbs/b0a25f11-4de.jpg",
+   "videoId": "WwmyD_dJdCU",
+   "startMs": 2438638,
+   "lengthMs": 60651,
+   "checked": true
   },
   {
    "id": "39bd4faa-eed",
@@ -869,9 +999,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-16T18:01:33.632Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1aFRqoA9JKkgoixWqlBuqQDmVraPS48fe/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1aFRqoA9JKkgoixWqlBuqQDmVraPS48fe&export=download",
-   "thumb": "thumbs/39bd4faa-eed.jpg"
+   "thumb": "thumbs/39bd4faa-eed.jpg",
+   "videoId": "WwmyD_dJdCU",
+   "startMs": 2384622,
+   "lengthMs": 67371,
+   "checked": true
   },
   {
    "id": "c0df041d-b20",
@@ -881,9 +1013,11 @@
    "byChannelId": "UCYv0cFxebCgV1iP6RbcN6nQ",
    "createdAt": "2026-10-16T18:00:52.862Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1ZB4rR1RZZmo4GXpPFTFmiP-0PXnpf6Pn/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1ZB4rR1RZZmo4GXpPFTFmiP-0PXnpf6Pn&export=download",
-   "thumb": "thumbs/c0df041d-b20.jpg"
+   "thumb": "thumbs/c0df041d-b20.jpg",
+   "videoId": "WwmyD_dJdCU",
+   "startMs": 2354627,
+   "lengthMs": 60203,
+   "checked": true
   },
   {
    "id": "906ee224-f9d",
@@ -893,9 +1027,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-14T17:51:04.423Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1fIG4uSVuLLV0UxCgzBnWX2H6gvahyBHW/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1fIG4uSVuLLV0UxCgzBnWX2H6gvahyBHW&export=download",
-   "thumb": "thumbs/906ee224-f9d.jpg"
+   "thumb": "thumbs/906ee224-f9d.jpg",
+   "videoId": "XfSqYu8Qydg",
+   "startMs": 5562350,
+   "lengthMs": 60480,
+   "checked": true
   },
   {
    "id": "f889a15f-378",
@@ -905,9 +1041,11 @@
    "byChannelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
    "createdAt": "2026-10-06T17:50:27.247Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/16Msfj6cspmiJ-pF0amfcKqO0U4y9fn2M/preview",
-   "download": "https://drive.usercontent.google.com/download?id=16Msfj6cspmiJ-pF0amfcKqO0U4y9fn2M&export=download",
-   "thumb": "thumbs/f889a15f-378.jpg"
+   "thumb": "thumbs/f889a15f-378.jpg",
+   "videoId": "os3SbcXuDb4",
+   "startMs": 6350182,
+   "lengthMs": 30976,
+   "checked": true
   },
   {
    "id": "a3a0daf2-360",
@@ -917,9 +1055,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-06T17:44:23.029Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/17-SE-HoSdPpjJeeVQIp8eXw7ZXJcHGOe/preview",
-   "download": "https://drive.usercontent.google.com/download?id=17-SE-HoSdPpjJeeVQIp8eXw7ZXJcHGOe&export=download",
-   "thumb": "thumbs/a3a0daf2-360.jpg"
+   "thumb": "thumbs/a3a0daf2-360.jpg",
+   "videoId": "os3SbcXuDb4",
+   "startMs": 5947174,
+   "lengthMs": 67051,
+   "checked": true
   },
   {
    "id": "8a68b34a-f71",
@@ -929,9 +1069,11 @@
    "byChannelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
    "createdAt": "2026-10-06T17:43:14.230Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1ghHvFBDzRmR7vuTe7BXxEdCD3DCk8rra/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1ghHvFBDzRmR7vuTe7BXxEdCD3DCk8rra&export=download",
-   "thumb": "thumbs/8a68b34a-f71.jpg"
+   "thumb": "thumbs/8a68b34a-f71.jpg",
+   "videoId": "os3SbcXuDb4",
+   "startMs": 5828176,
+   "lengthMs": 120214,
+   "checked": true
   },
   {
    "id": "1f410fec-72d",
@@ -941,9 +1083,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-06T17:22:54.077Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1JWi4rwV8QxcnynkmiPt8yEHjqgs188z_/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1JWi4rwV8QxcnynkmiPt8yEHjqgs188z_&export=download",
-   "thumb": "thumbs/1f410fec-72d.jpg"
+   "thumb": "thumbs/1f410fec-72d.jpg",
+   "videoId": "os3SbcXuDb4",
+   "startMs": 4635984,
+   "lengthMs": 90944,
+   "checked": true
   },
   {
    "id": "d67b30b1-335",
@@ -953,9 +1097,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-05T19:02:40.890Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1nwvmmDsv4YF-4F-ONyAKHXkONZHc_AP-/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1nwvmmDsv4YF-4F-ONyAKHXkONZHc_AP-&export=download",
-   "thumb": "thumbs/d67b30b1-335.jpg"
+   "thumb": "thumbs/d67b30b1-335.jpg",
+   "videoId": "SBeFe7cmkrg",
+   "startMs": 5734736,
+   "lengthMs": 110144,
+   "checked": true
   },
   {
    "id": "f9152cee-fc5",
@@ -965,9 +1111,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-05T17:46:52.569Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/10uEryNP5Yt0CabTIWGn8UQnk65S4Tily/preview",
-   "download": "https://drive.usercontent.google.com/download?id=10uEryNP5Yt0CabTIWGn8UQnk65S4Tily&export=download",
-   "thumb": "thumbs/f9152cee-fc5.jpg"
+   "thumb": "thumbs/f9152cee-fc5.jpg",
+   "videoId": "SBeFe7cmkrg",
+   "startMs": 1228795,
+   "lengthMs": 67200,
+   "checked": true
   },
   {
    "id": "8a456c82-fa8",
@@ -977,9 +1125,11 @@
    "byChannelId": "UColG8TKYu5GvEKqEC4gKzrA",
    "createdAt": "2026-10-05T17:39:54.438Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1CrM9Qxj1mHHh4uoeMOdEwtG97P57WhSN/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1CrM9Qxj1mHHh4uoeMOdEwtG97P57WhSN&export=download",
-   "thumb": "thumbs/8a456c82-fa8.jpg"
+   "thumb": "thumbs/8a456c82-fa8.jpg",
+   "videoId": "SBeFe7cmkrg",
+   "startMs": 808784,
+   "lengthMs": 67990,
+   "checked": true
   },
   {
    "id": "60e8ca44-10e",
@@ -989,9 +1139,11 @@
    "byChannelId": null,
    "createdAt": "2026-10-04T17:28:16.144Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1zUCYntO2lxnkiMkzJgnpvP-hKgCT8dhh/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1zUCYntO2lxnkiMkzJgnpvP-hKgCT8dhh&export=download",
-   "thumb": "thumbs/60e8ca44-10e.jpg"
+   "thumb": "thumbs/60e8ca44-10e.jpg",
+   "videoId": "dsNlg_2xuGE",
+   "startMs": 18989678,
+   "lengthMs": 60224,
+   "checked": true
   },
   {
    "id": "66bff279-2ee",
@@ -1001,9 +1153,11 @@
    "byChannelId": null,
    "createdAt": "2026-10-04T15:17:21.984Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1Adoh4a-cXeS5kI6N8kNZRSpkyLA4do7V/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1Adoh4a-cXeS5kI6N8kNZRSpkyLA4do7V&export=download",
-   "thumb": "thumbs/66bff279-2ee.jpg"
+   "thumb": "thumbs/66bff279-2ee.jpg",
+   "videoId": "dsNlg_2xuGE",
+   "startMs": 11135790,
+   "lengthMs": 60224,
+   "checked": true
   },
   {
    "id": "bc0ddcff-61e",
@@ -1013,9 +1167,11 @@
    "byChannelId": "UCYv0cFxebCgV1iP6RbcN6nQ",
    "createdAt": "2026-10-04T15:04:41.088Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1SMKTXe8z-0BIWVyOrZvnvnG6ExW8_JmO/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1SMKTXe8z-0BIWVyOrZvnvnG6ExW8_JmO&export=download",
-   "thumb": "thumbs/bc0ddcff-61e.jpg"
+   "thumb": "thumbs/bc0ddcff-61e.jpg",
+   "videoId": "dsNlg_2xuGE",
+   "startMs": 10353774,
+   "lengthMs": 80150,
+   "checked": true
   },
   {
    "id": "910425ff-411",
@@ -1025,9 +1181,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-04T15:04:37.300Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1WkJXJ_PIsyqy7PXryb3ex7EshehX6iyL/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1WkJXJ_PIsyqy7PXryb3ex7EshehX6iyL&export=download",
-   "thumb": "thumbs/910425ff-411.jpg"
+   "thumb": "thumbs/910425ff-411.jpg",
+   "videoId": "dsNlg_2xuGE",
+   "startMs": 10389763,
+   "lengthMs": 40235,
+   "checked": true
   },
   {
    "id": "2a350b19-718",
@@ -1037,9 +1195,11 @@
    "byChannelId": "UCjyv9tbiagUMAYhIXQb-29w",
    "createdAt": "2026-10-04T12:37:24.461Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1TbwmDJ8IIUtX_4BkOqol7h4_08ofA9vP/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1TbwmDJ8IIUtX_4BkOqol7h4_08ofA9vP&export=download",
-   "thumb": "thumbs/2a350b19-718.jpg"
+   "thumb": "thumbs/2a350b19-718.jpg",
+   "videoId": "dsNlg_2xuGE",
+   "startMs": 1555191,
+   "lengthMs": 60587,
+   "checked": true
   },
   {
    "id": "1bb01336-0b5",
@@ -1049,9 +1209,11 @@
    "byChannelId": "UCT7SzDcg7JVxFKMWLf-pi_Q",
    "createdAt": "2026-10-04T12:35:57.820Z",
    "vertical": false,
-   "embed": "https://drive.google.com/file/d/1GEzxbkrDJVFos0PomEz3ybN0eiOV7Chf/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1GEzxbkrDJVFos0PomEz3ybN0eiOV7Chf&export=download",
-   "thumb": "thumbs/1bb01336-0b5.jpg"
+   "thumb": "thumbs/1bb01336-0b5.jpg",
+   "videoId": "dsNlg_2xuGE",
+   "startMs": 1470242,
+   "lengthMs": 60416,
+   "checked": true
   },
   {
    "id": "16C3B0TJSm3y",
@@ -1062,7 +1224,6 @@
    "createdAt": "2026-10-04T11:06:40.852Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/16C3B0TJSm3ycb7SRAF5laDLMxtHrrC3L/preview",
-   "download": "https://drive.usercontent.google.com/download?id=16C3B0TJSm3ycb7SRAF5laDLMxtHrrC3L&export=download",
    "thumb": "thumbs/16C3B0TJSm3ycb7SRAF5laDLMxtHrrC3L.jpg"
   },
   {
@@ -1074,7 +1235,6 @@
    "createdAt": "2026-10-04T11:06:21.663Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1gxLWPrm9aoQONdpAnuLy0tG5DTZMYrAf/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1gxLWPrm9aoQONdpAnuLy0tG5DTZMYrAf&export=download",
    "thumb": "thumbs/1gxLWPrm9aoQONdpAnuLy0tG5DTZMYrAf.jpg"
   },
   {
@@ -1086,7 +1246,6 @@
    "createdAt": "2026-10-04T11:06:12.209Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1oF9zi_lSkc3P_swNUPfN0a1gleuUKz9u/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1oF9zi_lSkc3P_swNUPfN0a1gleuUKz9u&export=download",
    "thumb": "thumbs/1oF9zi_lSkc3P_swNUPfN0a1gleuUKz9u.jpg"
   },
   {
@@ -1098,7 +1257,6 @@
    "createdAt": "2026-10-04T11:05:46.431Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1Sh7RbKmkBYaft7E1hCIyOXpBwapUVg-x/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1Sh7RbKmkBYaft7E1hCIyOXpBwapUVg-x&export=download",
    "thumb": "thumbs/1Sh7RbKmkBYaft7E1hCIyOXpBwapUVg-x.jpg"
   },
   {
@@ -1110,7 +1268,6 @@
    "createdAt": "2026-10-04T11:05:20.101Z",
    "vertical": true,
    "embed": "https://drive.google.com/file/d/1gdzKjVPomx1ymPcFk3_6eTmSbWU_LK7v/preview",
-   "download": "https://drive.usercontent.google.com/download?id=1gdzKjVPomx1ymPcFk3_6eTmSbWU_LK7v&export=download",
    "thumb": "thumbs/1gdzKjVPomx1ymPcFk3_6eTmSbWU_LK7v.jpg"
   }
  ],
