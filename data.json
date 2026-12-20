@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-20T18:28:52.172Z",
+ "updatedAt": "2026-12-20T18:38:59.260Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -96,7 +96,7 @@
  "stats": {
   "clips": 44,
   "topClipper": "@Madhav_Khanna",
-  "mostActive": "@cractooth"
+  "mostActive": "@palac_vatsa"
  },
  "clips": [
   {
@@ -702,28 +702,21 @@
   }
  ],
  "active": {
-  "weekStart": "2026-12-14",
+  "weekStart": "2026-12-21",
   "top": [
+   {
+    "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
+    "name": "@palac_vatsa",
+    "points": 18,
+    "streams": 1,
+    "messages": 11
+   },
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 457,
-    "streams": 13,
-    "messages": 531
-   },
-   {
-    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-    "name": "@Kunal_Luthra",
-    "points": 223,
-    "streams": 8,
-    "messages": 222
-   },
-   {
-    "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
-    "name": "@Zahwab",
-    "points": 203,
-    "streams": 7,
-    "messages": 164
+    "points": 16,
+    "streams": 1,
+    "messages": 12
    }
   ]
  },
@@ -771,9 +764,9 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1428,
+    "total": 1435,
     "clipPoints": 0,
-    "activityPoints": 1428,
+    "activityPoints": 1435,
     "clips": 0
    },
    "runnersUp": [
