@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-23T18:26:08.441Z",
+ "updatedAt": "2026-12-23T18:36:51.611Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -53,6 +53,18 @@
    "text": "Bookmarks the moment with a timestamp so it can be found later."
   },
   {
+   "cmd": "!tts",
+   "example": "!tts gg everyone",
+   "text": "Reads your message out loud on stream. No links.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!ping",
+   "example": "!ping",
+   "text": "Gets the streamer's attention: the stream voice says your name.",
+   "tag": "Everyone"
+  },
+  {
    "cmd": "!clips",
    "example": "!clips",
    "text": "Get the link to every saved clip."
@@ -84,6 +96,48 @@
    "example": "yes",
    "text": "Approve or drop a waiting clip. If several are waiting, add the code from the prompt: yes K7QM.",
    "tag": "Nakama only"
+  },
+  {
+   "cmd": "!tts0",
+   "example": "!tts0 gg chat",
+   "text": "3.8 Flash TTS. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts1",
+   "example": "!tts1 gg chat",
+   "text": "3.8 Flash-Lite TTS. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts2",
+   "example": "!tts2 gg chat",
+   "text": "3.1 Flash TTS (preview). Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts3",
+   "example": "!tts3 gg chat",
+   "text": "2.5 Flash TTS (preview). Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts4",
+   "example": "!tts4 gg chat",
+   "text": "Indus Inaya - CPU Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts5",
+   "example": "!tts5 gg chat",
+   "text": "Jugnu Lite - CPU Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
+  },
+  {
+   "cmd": "!tts6",
+   "example": "!tts6 gg chat",
+   "text": "C · bright Hinglish. Falls back through lower entries if unavailable.",
+   "tag": "Everyone"
   },
   {
    "cmd": "!aah",
@@ -1216,9 +1270,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 152,
+    "points": 159,
     "streams": 6,
-    "messages": 149
+    "messages": 157
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1287,9 +1341,9 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1571,
+    "total": 1578,
     "clipPoints": 0,
-    "activityPoints": 1571,
+    "activityPoints": 1578,
     "clips": 0
    },
    "runnersUp": [
