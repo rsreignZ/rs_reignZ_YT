@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-24T18:38:59.032Z",
+ "updatedAt": "2026-12-24T18:49:11.812Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1270,9 +1270,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 213,
+    "points": 218,
     "streams": 7,
-    "messages": 209
+    "messages": 214
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1341,9 +1341,9 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1632,
+    "total": 1637,
     "clipPoints": 0,
-    "activityPoints": 1632,
+    "activityPoints": 1637,
     "clips": 0
    },
    "runnersUp": [
