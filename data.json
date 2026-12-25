@@ -2,7 +2,7 @@
  "version": 2,
  "title": "Stream clips",
  "channel": null,
- "updatedAt": "2026-12-25T23:07:09.660Z",
+ "updatedAt": "2026-12-25T23:17:19.157Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1270,23 +1270,23 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 405,
+    "points": 415,
     "streams": 10,
-    "messages": 470
+    "messages": 488
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 240,
+    "points": 250,
     "streams": 6,
-    "messages": 295
+    "messages": 313
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
     "name": "@palac_vatsa",
-    "points": 175,
+    "points": 181,
     "streams": 6,
-    "messages": 222
+    "messages": 238
    }
   ]
  },
@@ -1341,16 +1341,16 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1824,
+    "total": 1834,
     "clipPoints": 0,
-    "activityPoints": 1824,
+    "activityPoints": 1834,
     "clips": 0
    },
    "runnersUp": [
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 1267
+     "total": 1277
     },
     {
      "name": "@Madhav_Khanna",
