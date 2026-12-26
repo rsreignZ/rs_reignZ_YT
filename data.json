@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-26T21:08:38.805Z",
+ "updatedAt": "2026-12-26T21:08:44.976Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -669,6 +669,17 @@
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "3d84b91e-b1f",
+   "title": "Chat highlight",
+   "seconds": 15,
+   "by": "@cractooth",
+   "byChannelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "createdAt": "2026-12-26T21:08:23.348Z",
+   "vertical": false,
+   "thumb": "thumbs/3d84b91e-b1f.jpg",
+   "embed": "https://drive.google.com/file/d/1CLicJv630-3ZCsfNxFIwFUtcmHx1q-pL/preview"
+  },
   {
    "id": "639564f8-c74",
    "title": "Chat highlight",
