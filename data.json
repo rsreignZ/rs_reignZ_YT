@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-26T20:53:01.048Z",
+ "updatedAt": "2026-12-26T20:55:06.503Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -664,11 +664,33 @@
   }
  ],
  "stats": {
-  "clips": 49,
+  "clips": 52,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "9e1473c2-b6b",
+   "title": "Chat highlight",
+   "seconds": 30,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-26T20:54:37.766Z",
+   "vertical": false,
+   "thumb": "thumbs/9e1473c2-b6b.jpg",
+   "embed": "https://drive.google.com/file/d/1Td-BoTP1Rg0BBlKwRcn-SNbUrNSINmUX/preview"
+  },
+  {
+   "id": "bf01e5a9-7d2",
+   "title": "Chat highlight",
+   "seconds": 60,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-26T20:53:30.863Z",
+   "vertical": false,
+   "thumb": "thumbs/bf01e5a9-7d2.jpg",
+   "embed": "https://drive.google.com/file/d/14pcwC3PwpU8SiLk6YKavzJf-U0ymBuyo/preview"
+  },
   {
    "id": "683a97fd-55c",
    "title": "Chat highlight",
@@ -1310,16 +1332,16 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 450,
+    "points": 452,
     "streams": 11,
-    "messages": 540
+    "messages": 543
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 295,
+    "points": 297,
     "streams": 7,
-    "messages": 377
+    "messages": 379
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
@@ -1342,8 +1364,8 @@
    "rank": 2,
    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "name": "@Kunal_Luthra",
-   "clips": 7,
-   "score": 700
+   "clips": 9,
+   "score": 900
   },
   {
    "rank": 3,
@@ -1365,6 +1387,13 @@
    "name": "@TestingAccount-g9z",
    "clips": 1,
    "score": 100
+  },
+  {
+   "rank": 6,
+   "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "name": "@cractooth",
+   "clips": 1,
+   "score": 100
   }
  ],
  "months": [
@@ -1374,16 +1403,16 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1869,
-    "clipPoints": 0,
-    "activityPoints": 1869,
-    "clips": 0
+    "total": 1971,
+    "clipPoints": 100,
+    "activityPoints": 1871,
+    "clips": 1
    },
    "runnersUp": [
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 1622
+     "total": 1824
     },
     {
      "name": "@Madhav_Khanna",
