@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-26T21:02:32.522Z",
+ "updatedAt": "2026-12-26T21:04:55.484Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -664,11 +664,22 @@
   }
  ],
  "stats": {
-  "clips": 54,
+  "clips": 55,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "eb958c1a-19e",
+   "title": "Chat highlight",
+   "seconds": 15,
+   "by": "@cractooth",
+   "byChannelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "createdAt": "2026-12-26T21:04:34.746Z",
+   "vertical": false,
+   "thumb": "thumbs/eb958c1a-19e.jpg",
+   "embed": "https://drive.google.com/file/d/1ar_ZgWrAvDnN4rkIIIG5ofYV1gAlcMnU/preview"
+  },
   {
    "id": "0155ca15-926",
    "title": "Chat highlight",
@@ -1365,9 +1376,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 457,
+    "points": 458,
     "streams": 11,
-    "messages": 551
+    "messages": 553
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1409,15 +1420,15 @@
   },
   {
    "rank": 4,
-   "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
-   "name": "@Zahwab",
-   "clips": 2,
-   "score": 200
+   "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "name": "@cractooth",
+   "clips": 3,
+   "score": 300
   },
   {
    "rank": 5,
-   "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-   "name": "@cractooth",
+   "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
+   "name": "@Zahwab",
    "clips": 2,
    "score": 200
   },
@@ -1436,10 +1447,10 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 2076,
-    "clipPoints": 200,
-    "activityPoints": 1876,
-    "clips": 2
+    "total": 2177,
+    "clipPoints": 300,
+    "activityPoints": 1877,
+    "clips": 3
    },
    "runnersUp": [
     {
