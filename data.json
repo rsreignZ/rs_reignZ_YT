@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-26T20:57:11.878Z",
+ "updatedAt": "2026-12-26T20:59:16.750Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -664,11 +664,22 @@
   }
  ],
  "stats": {
-  "clips": 52,
+  "clips": 53,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "9d2cda49-0b6",
+   "title": "Chat highlight",
+   "seconds": 30,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-26T20:57:40.466Z",
+   "vertical": false,
+   "thumb": "thumbs/9d2cda49-0b6.jpg",
+   "embed": "https://drive.google.com/file/d/1lKSib0jEEIrG3zkHlbcb8eJb-irqjC1y/preview"
+  },
   {
    "id": "be955046-c3b",
    "title": "Chat highlight",
@@ -1343,16 +1354,16 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 454,
+    "points": 455,
     "streams": 11,
-    "messages": 545
+    "messages": 547
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 298,
+    "points": 299,
     "streams": 7,
-    "messages": 381
+    "messages": 382
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
@@ -1375,8 +1386,8 @@
    "rank": 2,
    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "name": "@Kunal_Luthra",
-   "clips": 9,
-   "score": 900
+   "clips": 10,
+   "score": 1000
   },
   {
    "rank": 3,
@@ -1414,16 +1425,16 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 1973,
+    "total": 1974,
     "clipPoints": 100,
-    "activityPoints": 1873,
+    "activityPoints": 1874,
     "clips": 1
    },
    "runnersUp": [
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 1825
+     "total": 1926
     },
     {
      "name": "@Madhav_Khanna",
