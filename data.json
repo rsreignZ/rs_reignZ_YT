@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-26T18:46:25.496Z",
+ "updatedAt": "2026-12-26T18:57:02.549Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1295,16 +1295,16 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 270,
+    "points": 271,
     "streams": 7,
-    "messages": 330
+    "messages": 332
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
     "name": "@palac_vatsa",
-    "points": 183,
-    "streams": 6,
-    "messages": 242
+    "points": 195,
+    "streams": 7,
+    "messages": 245
    }
   ]
  },
@@ -1361,7 +1361,7 @@
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 1397
+     "total": 1398
     },
     {
      "name": "@Madhav_Khanna",
