@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-27T18:17:38.297Z",
+ "updatedAt": "2026-12-27T18:19:42.657Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -94,11 +94,33 @@
   }
  ],
  "stats": {
-  "clips": 63,
+  "clips": 64,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "5739fbeb-a07",
+   "title": "Chat highlight",
+   "seconds": 30,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-27T18:18:49.307Z",
+   "vertical": false,
+   "thumb": "thumbs/5739fbeb-a07.jpg",
+   "embed": "https://drive.google.com/file/d/1m-palsRkdlcWtbsj58b7-VBRZlH3B3be/preview"
+  },
+  {
+   "id": "5d4caca9-9c3",
+   "title": "Chat highlight",
+   "seconds": 30,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-27T18:17:27.139Z",
+   "vertical": false,
+   "thumb": "thumbs/5d4caca9-9c3.jpg",
+   "embed": "https://drive.google.com/file/d/1wBJ35yjJArOO3X21jq8R0R7fvLaxFHVi/preview"
+  },
   {
    "id": "3eeb82f7-75e",
    "title": "Chat highlight",
@@ -890,9 +912,9 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 344,
+    "points": 345,
     "streams": 8,
-    "messages": 426
+    "messages": 427
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
@@ -915,8 +937,8 @@
    "rank": 2,
    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "name": "@Kunal_Luthra",
-   "clips": 15,
-   "score": 1500
+   "clips": 16,
+   "score": 1600
   },
   {
    "rank": 3,
@@ -952,18 +974,18 @@
    "month": "2026-12",
    "inProgress": true,
    "winner": {
-    "name": "@cractooth",
-    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 2518,
-    "clipPoints": 600,
-    "activityPoints": 1918,
-    "clips": 6
+    "name": "@Kunal_Luthra",
+    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+    "total": 2572,
+    "clipPoints": 1500,
+    "activityPoints": 1072,
+    "clips": 15
    },
    "runnersUp": [
     {
-     "name": "@Kunal_Luthra",
-     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 2471
+     "name": "@cractooth",
+     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+     "total": 2518
     },
     {
      "name": "@Madhav_Khanna",
