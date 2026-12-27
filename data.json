@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-27T18:39:16.179Z",
+ "updatedAt": "2026-12-27T18:41:21.335Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -99,6 +99,17 @@
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "5392549f-9a1",
+   "title": "Chat highlight",
+   "seconds": 15,
+   "by": "@cractooth",
+   "byChannelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "createdAt": "2026-12-27T18:39:05.148Z",
+   "vertical": false,
+   "thumb": "thumbs/5392549f-9a1.jpg",
+   "embed": "https://drive.google.com/file/d/1i0VnlSCaOo-qFqB7sJnhYU9jQ5cFBTx_/preview"
+  },
   {
    "id": "920dcb9d-e83",
    "title": "Chat highlight",
@@ -960,9 +971,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 13,
+    "points": 15,
     "streams": 1,
-    "messages": 4
+    "messages": 7
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
@@ -1040,7 +1051,7 @@
     {
      "name": "@cractooth",
      "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 2621
+     "total": 2623
     },
     {
      "name": "@Madhav_Khanna",
