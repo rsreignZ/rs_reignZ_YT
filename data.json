@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-27T17:33:55.651Z",
+ "updatedAt": "2026-12-27T17:40:45.577Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -94,7 +94,7 @@
   }
  ],
  "stats": {
-  "clips": 60,
+  "clips": 62,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@cractooth"
  },
@@ -861,16 +861,16 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 489,
+    "points": 494,
     "streams": 12,
-    "messages": 589
+    "messages": 598
    },
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 335,
+    "points": 339,
     "streams": 8,
-    "messages": 413
+    "messages": 419
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
@@ -893,20 +893,20 @@
    "rank": 2,
    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "name": "@Kunal_Luthra",
-   "clips": 13,
-   "score": 1300
+   "clips": 14,
+   "score": 1400
   },
   {
    "rank": 3,
-   "channelId": "UCYv0cFxebCgV1iP6RbcN6nQ",
-   "name": "@gurimmureapah",
-   "clips": 5,
-   "score": 500
+   "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "name": "@cractooth",
+   "clips": 6,
+   "score": 600
   },
   {
    "rank": 4,
-   "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-   "name": "@cractooth",
+   "channelId": "UCYv0cFxebCgV1iP6RbcN6nQ",
+   "name": "@gurimmureapah",
    "clips": 5,
    "score": 500
   },
@@ -932,16 +932,16 @@
    "winner": {
     "name": "@cractooth",
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-    "total": 2408,
-    "clipPoints": 500,
-    "activityPoints": 1908,
-    "clips": 5
+    "total": 2513,
+    "clipPoints": 600,
+    "activityPoints": 1913,
+    "clips": 6
    },
    "runnersUp": [
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 2262
+     "total": 2366
     },
     {
      "name": "@Madhav_Khanna",
