@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-27T17:09:55.619Z",
+ "updatedAt": "2026-12-27T17:12:00.694Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -99,6 +99,17 @@
   "mostActive": "@cractooth"
  },
  "clips": [
+  {
+   "id": "e5c8bde1-217",
+   "title": "Chat highlight",
+   "seconds": 30,
+   "by": "@Kunal_Luthra",
+   "byChannelId": "UCbRwp9AAIMBxBMFKywpAQbw",
+   "createdAt": "2026-12-27T17:09:44.436Z",
+   "vertical": false,
+   "thumb": "thumbs/e5c8bde1-217.jpg",
+   "embed": "https://drive.google.com/file/d/1CPjXOW5Uy5gm-jLzpa7RgStThOmAmsAI/preview"
+  },
   {
    "id": "c0acdf37-d10",
    "title": "Chat highlight",
