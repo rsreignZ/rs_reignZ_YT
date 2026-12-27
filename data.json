@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-27T16:54:09.486Z",
+ "updatedAt": "2026-12-27T17:09:55.619Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -94,7 +94,7 @@
   }
  ],
  "stats": {
-  "clips": 59,
+  "clips": 60,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@cractooth"
  },
@@ -857,9 +857,9 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 329,
+    "points": 332,
     "streams": 8,
-    "messages": 406
+    "messages": 409
    },
    {
     "channelId": "UCpuIi_UQN893tpWg_7aeLBA",
@@ -882,8 +882,8 @@
    "rank": 2,
    "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
    "name": "@Kunal_Luthra",
-   "clips": 12,
-   "score": 1200
+   "clips": 13,
+   "score": 1300
   },
   {
    "rank": 3,
@@ -930,7 +930,7 @@
     {
      "name": "@Kunal_Luthra",
      "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-     "total": 2156
+     "total": 2259
     },
     {
      "name": "@Madhav_Khanna",
