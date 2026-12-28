@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-28T17:15:28.786Z",
+ "updatedAt": "2026-12-28T17:20:48.217Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -664,11 +664,22 @@
   }
  ],
  "stats": {
-  "clips": 70,
+  "clips": 71,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@Kunal_Luthra"
  },
  "clips": [
+  {
+   "id": "c560b775-043",
+   "title": "Chat highlight",
+   "seconds": 20,
+   "by": "@cractooth",
+   "byChannelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "createdAt": "2026-12-28T17:20:22.390Z",
+   "vertical": false,
+   "thumb": "thumbs/c560b775-043.jpg",
+   "embed": "https://drive.google.com/file/d/1aIqemzJtIXVylKI2O0s-OF0TuZb-1PCH/preview"
+  },
   {
    "id": "5392549f-9a1",
    "title": "Chat highlight",
@@ -1548,9 +1559,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 93,
+    "points": 94,
     "streams": 2,
-    "messages": 123
+    "messages": 124
    },
    {
     "channelId": "UCfHjvEB8fAnZ-KIywx1Q07Q",
@@ -1580,8 +1591,8 @@
    "rank": 3,
    "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
    "name": "@cractooth",
-   "clips": 7,
-   "score": 700
+   "clips": 8,
+   "score": 800
   },
   {
    "rank": 4,
@@ -1621,7 +1632,7 @@
     {
      "name": "@cractooth",
      "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 2701
+     "total": 2802
     },
     {
      "name": "@Madhav_Khanna",
