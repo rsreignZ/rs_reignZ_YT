@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-29T20:15:21.048Z",
+ "updatedAt": "2026-12-29T20:17:26.015Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -664,11 +664,22 @@
   }
  ],
  "stats": {
-  "clips": 71,
+  "clips": 72,
   "topClipper": "@Madhav_Khanna",
   "mostActive": "@Kunal_Luthra"
  },
  "clips": [
+  {
+   "id": "4d9bd335-f96",
+   "title": "Chat highlight",
+   "seconds": 20,
+   "by": "@Zahwab",
+   "byChannelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
+   "createdAt": "2026-12-29T20:16:13.148Z",
+   "vertical": false,
+   "thumb": "thumbs/4d9bd335-f96.jpg",
+   "embed": "https://drive.google.com/file/d/1BF2ymjkxDUFFtS59or39ThYfa_XxDZ6k/preview"
+  },
   {
    "id": "c560b775-043",
    "title": "Chat highlight",
@@ -1552,9 +1563,9 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 197,
+    "points": 198,
     "streams": 3,
-    "messages": 301
+    "messages": 303
    },
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
@@ -1564,11 +1575,11 @@
     "messages": 167
    },
    {
-    "channelId": "UCykVleA0UcHxvDRP09nMZ8Q",
-    "name": "@ShouryaThakur_12",
-    "points": 30,
-    "streams": 1,
-    "messages": 40
+    "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
+    "name": "@Zahwab",
+    "points": 31,
+    "streams": 2,
+    "messages": 12
    }
   ]
  },
@@ -1605,8 +1616,8 @@
    "rank": 5,
    "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
    "name": "@Zahwab",
-   "clips": 2,
-   "score": 200
+   "clips": 3,
+   "score": 300
   },
   {
    "rank": 6,
@@ -1623,9 +1634,9 @@
    "winner": {
     "name": "@Kunal_Luthra",
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-    "total": 3264,
+    "total": 3265,
     "clipPoints": 2000,
-    "activityPoints": 1264,
+    "activityPoints": 1265,
     "clips": 20
    },
    "runnersUp": [
@@ -1635,9 +1646,9 @@
      "total": 2840
     },
     {
-     "name": "@Madhav_Khanna",
-     "channelId": "UCjyv9tbiagUMAYhIXQb-29w",
-     "total": 558
+     "name": "@Zahwab",
+     "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
+     "total": 613
     }
    ]
   },
