@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-30T19:15:28.686Z",
+ "updatedAt": "2026-12-30T19:17:33.715Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -669,6 +669,17 @@
   "mostActive": "@Kunal_Luthra"
  },
  "clips": [
+  {
+   "id": "ba6a9f8f-4e4",
+   "title": "Chat highlight",
+   "seconds": 15,
+   "by": "@cractooth",
+   "byChannelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
+   "createdAt": "2026-12-30T19:15:16.687Z",
+   "vertical": false,
+   "thumb": "thumbs/ba6a9f8f-4e4.jpg",
+   "embed": "https://drive.google.com/file/d/11b0rX7_i228im9y5exTEgRSfXyaCaoFI/preview"
+  },
   {
    "id": "4d9bd335-f96",
    "title": "Chat highlight",
@@ -1570,9 +1581,9 @@
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 217,
+    "points": 218,
     "streams": 4,
-    "messages": 286
+    "messages": 287
    },
    {
     "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
@@ -1643,7 +1654,7 @@
     {
      "name": "@cractooth",
      "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 3025
+     "total": 3026
     },
     {
      "name": "@Zahwab",
