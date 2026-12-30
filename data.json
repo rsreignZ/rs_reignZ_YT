@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2026-12-29T21:17:54.443Z",
+ "updatedAt": "2026-12-30T17:33:02.124Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1563,9 +1563,9 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 219,
-    "streams": 3,
-    "messages": 328
+    "points": 235,
+    "streams": 4,
+    "messages": 337
    },
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
@@ -1634,9 +1634,9 @@
    "winner": {
     "name": "@Kunal_Luthra",
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-    "total": 3286,
+    "total": 3302,
     "clipPoints": 2000,
-    "activityPoints": 1286,
+    "activityPoints": 1302,
     "clips": 20
    },
    "runnersUp": [
