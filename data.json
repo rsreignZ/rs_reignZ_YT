@@ -5,7 +5,7 @@
   "name": "rs_reignZ",
   "url": "https://www.youtube.com/channel/UCT7SzDcg7JVxFKMWLf-pi_Q"
  },
- "updatedAt": "2027-01-01T17:18:11.414Z",
+ "updatedAt": "2027-01-01T17:45:35.003Z",
  "timeZone": "Asia/Calcutta",
  "pointsPerClip": 100,
  "activityRules": {
@@ -1058,23 +1058,23 @@
    {
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
     "name": "@Kunal_Luthra",
-    "points": 405,
+    "points": 406,
     "streams": 6,
-    "messages": 568
+    "messages": 570
    },
    {
     "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
     "name": "@cractooth",
-    "points": 338,
+    "points": 346,
     "streams": 6,
-    "messages": 439
+    "messages": 448
    },
    {
-    "channelId": "UCB6R4QiAv5CXUaOPxjwbW7w",
-    "name": "@Zahwab",
-    "points": 80,
-    "streams": 5,
-    "messages": 42
+    "channelId": "UCow6iX1fOVXNvV9zm2xyLIw",
+    "name": "@PiyushGupta0",
+    "points": 90,
+    "streams": 4,
+    "messages": 71
    }
   ]
  },
@@ -1129,16 +1129,16 @@
    "winner": {
     "name": "@Kunal_Luthra",
     "channelId": "UCbRwp9AAIMBxBMFKywpAQbw",
-    "total": 72,
+    "total": 73,
     "clipPoints": 0,
-    "activityPoints": 72,
+    "activityPoints": 73,
     "clips": 0
    },
    "runnersUp": [
     {
      "name": "@cractooth",
      "channelId": "UCH4iS3WPMPWsnZNAOmf8Rwg",
-     "total": 58
+     "total": 66
     },
     {
      "name": "@Son_Goatku69",
